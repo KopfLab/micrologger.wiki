@@ -20,23 +20,23 @@ Once connected, the display on the brain will switch to one showing the device s
 ![Brain overview screen - connected](images/micrologger_display_configured_3x.png)
 
 - **Line 1**: this line shows information about the OD reader
- - **left**: 
- - **right**: 
+  - **left**: 
+  - **right**: 
 - **Line 2**: this line shows information about
- - **left**: 
- - **right**: 
+  - **left**: 
+  - **right**: 
 - **Line 3**: this line shows information about
- - **left**: 
- - **right**: 
+  - **left**: 
+  - **right**: 
 - **Line 4**: this line shows information about
- - **left**: 
- - **right**: 
+  - **left**: 
+  - **right**: 
 - **Line 5**: this line shows information about
- - **left**: 
- - **right**: 
+  - **left**: 
+  - **right**: 
 - **Line 6**: this line shows information about
- - **left**: 
- - **right**: 
+  - **left**: 
+  - **right**: 
 
 Note that you can connect/disconnect µLogger devices at any time (including before powering up the brain). The settings are stored in the brain (not on the device) and will be transmitted to whichever device gets connected. However, powering down a brain (on purpose or from e.g. a power outtage) will reset all µLogger settings to the last saved state. However, any saved state IS preserved across power outtages and the µLogger will simply resume where it left off after power cycling. How to change µLogger settings and saving device states is explained in detail on the [[Device Control]] page but we recommend you follow this Getting Started guide until we get to that page.
 
