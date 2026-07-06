@@ -1,88 +1,43 @@
-# Device Control
+The **Device Control** tab (owners/admins only) lets you inspect and change the settings of the experiment's µLoggers in real time. Once you have adjusted the settings for your experiment and zero'ed your culture tubes (see **Quick actions**), it's time to start your experiment in the [[Experiment Configuration]].
 
-The **Device Control** tab (owners/admins only) lets you inspect and change the
-settings of the experiment's µLoggers in real time. It is powered by the
-[sddsParticle](https://github.com/KopfLab/sddsParticle) device controller, so the
-interface is built automatically from each device's self-described structure.
+![Device Control](images/device_control.png)
 
-<!-- Screenshot placeholder: the Device Control tab -->
-![Device Control](images/device-control-overview.png)
+## Selecting µLoggers
 
-## Selecting devices
-
-The **left sidebar** shows the devices under the control of this experiment. Select
-the device(s) you want to work with; use the buttons above the table to refresh the
-list, select/deselect all, or adjust which columns are shown.
-
-<!-- Screenshot placeholder: the devices selection card -->
-![Device selection](images/device-control-devices.png)
+The **left sidebar** shows the µLoggers under the control of this experiment. Select the µLogger(s) you want to work with; use the buttons above the table to refresh the list, select/deselect all, or adjust which µLogger info columns are shown.
 
 ## Data structures
 
-The main **Data structures** card shows the selected devices' settings as an
-editable tree. Each value is rendered with an editor appropriate to its type
-(numbers, on/off switches, durations, times of day, resistances, …). Click a row
-to change its value; edited values are collected into a queue and only sent to the
-devices when you choose.
+The main **Data structures** card shows the selected µLoggers' settings. Use **Request latest data** to pull the current values from the µLoggers (only works for those that are online). You can browse the available settings, search them, and edit as you see fit. Please consult the extensive documentation for this [GUI component](https://github.com/KopfLab/sddsParticle#using-the-app) on help with editing settings, sending commands, adjusting publishing behaviour etc. For a full description of everything that can be adjusted on a µLogger through this tree, see the [**µLogger SDDS structure tree**](https://github.com/KopfLab/micrologger_device#the-sdds-structure-tree) (OD reader, stirrer, illumination, etc.), in addition to the common [**`SYSTEM` settings**](https://github.com/KopfLab/SDDS_particleSpike#the-system-structure) shared by every SDDS Particle device (identity, vitals, and recording/publishing). 
 
-Use **Request latest data** to pull the current values from the devices.
-
-For a full description of everything that can be adjusted on a µLogger through this
-tree, see the
-[**SDDS structure tree**](https://github.com/KopfLab/micrologger_device#the-sdds-structure-tree)
-of the µLogger device (the device-specific settings, e.g. the OD reader and
-stirrer), in addition to the common
-[**`SYSTEM` settings**](https://github.com/KopfLab/SDDS_particleSpike#the-system-structure)
-shared by every SDDS Particle device (identity, vitals, and recording/publishing).
-
-<!-- Screenshot placeholder: editing a data structure value -->
-![Editing device settings](images/device-control-structures.png)
+For the most commonly used operations, take a look at the quick actions below.
 
 ## Quick actions
 
-The **Quick actions** menu provides one-click shortcuts for the common µLogger
-operations:
+The **Quick actions** menu provides most of the one-click shortcuts used for common µLogger operations:
 
 | Action | What it does |
 | --- | --- |
 | **Zero OD Reader** | Zero the optical-density reader. |
+| **Change read interval** | Change how frequently the optical density is measured. |
+| **Change publish interval** | Change how frequently the data is recorded (i.e. how long the averaging interval is for OD measurements). |
 | **Start stirring** | Start the stirrer. |
 | **Stop stirring** | Stop the stirrer. |
 | **Change speed** | Edit the stirrer set-point (rpm). |
-| **Save state** | Persist the current settings on the device. |
-
-<!-- Screenshot placeholder: the quick actions menu -->
-![Quick actions](images/device-control-quick-actions.png)
+| **Save state** | Store the current settings on the device (after a power out, the device will resume with the last saved settings). |
 
 ## Controls
 
-The **Controls** menu holds the remaining device operations:
+The **Controls** menu makes additional information about the µLoggers and their logs accessible:
 
 | Control | What it does |
 | --- | --- |
-| **Send queue** | Review the queued changes and send the selected commands to the devices. |
+| **Send queue** | Check previous commands and (re)send selected commands to the devices. |
 | **Show/hide publishing** | Show or hide (and edit) the publishing interval of each variable. |
 | **Show/hide SYSTEM / HARDWARE** | Show or hide the system and hardware sections of the tree. |
 | **Fetch cmd logs** | Show the recent command history of the selected devices. |
 | **Show events** | Show the live data events streamed by the selected devices. |
 
-Commands are only ever sent to devices that are connected; anything queued for a
-disconnected device is reported and skipped.
-
-<!-- Screenshot placeholder: the controls menu / send queue -->
-![Controls](images/device-control-controls.png)
-
 ## Publishing settings
 
-How often each measurement is recorded to the µLogger database is controlled
-**per variable**. When you edit a variable, the **Publishing** tab lets you choose
-whether it is sent on every change, averaged over an interval, or not recorded at
-all — and the **Show/hide publishing** control reveals each variable's current
-setting next to its value in the tree.
-
-For a full description of the available per-variable publishing options, see the
-[**Per-variable publishing**](https://github.com/KopfLab/sddsParticle#per-variable-publishing)
-section of the sddsParticle documentation.
-
-<!-- Screenshot placeholder: the per-variable publishing settings -->
-![Publishing settings](images/device-control-publishing.png)
+How often each measurement is recorded to the µLogger database can be controlled for each variable/setting individually. Typically, the publish interval (see quick actions) takes care of this setting for all variables. For a full description of the available fine-tuning per-variable publishing options, see the [**Per-variable publishing**](https://github.com/KopfLab/sddsParticle#per-variable-publishing) section of the sddsParticle documentation.
