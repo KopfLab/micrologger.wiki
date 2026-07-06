@@ -1,5 +1,12 @@
 # Getting Started
 
+## Setting up the µLoggers
+
+![brain screen](images/micrologger_display.png)
+
+![brain screen amplified](images/micrologger_display_8x.png)
+
+
 ## Signing in
 
 The µLogger GUI is a shared, multi-user web app. Open the app URL and sign in with
