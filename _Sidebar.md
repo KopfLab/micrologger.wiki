@@ -1,4 +1,4 @@
-### µLogger GUI
+### µLoggers
 
 - [[Home]]
 - [[Getting Started]]

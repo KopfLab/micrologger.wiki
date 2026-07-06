@@ -27,6 +27,14 @@ devices when you choose.
 
 Use **Request latest data** to pull the current values from the devices.
 
+For a full description of everything that can be adjusted on a µLogger through this
+tree, see the
+[**SDDS structure tree**](https://github.com/KopfLab/micrologger_device#the-sdds-structure-tree)
+of the µLogger device (the device-specific settings, e.g. the OD reader and
+stirrer), in addition to the common
+[**`SYSTEM` settings**](https://github.com/KopfLab/SDDS_particleSpike#the-system-structure)
+shared by every SDDS Particle device (identity, vitals, and recording/publishing).
+
 <!-- Screenshot placeholder: editing a data structure value -->
 ![Editing device settings](images/device-control-structures.png)
 
