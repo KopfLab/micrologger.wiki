@@ -12,7 +12,9 @@ With your **µLoggers** set up, it is time to set up an experiment. Log into the
 - **control the µLoggers** directly — edit their settings, start/stop stirring, zero the optical density detector, etc.
 - **visualize** the recorded time-series data and export it
 
-After signing into the app you land on the main screen (see screenshot below). Jump over to the **[[Experiments]]** tutorial next to create a new experiment or work with an existing one.
+After signing into the app you land on the main screen (see screenshot below). 
+
+Next: jump over to the **[[experiments]]** tutorial to create a new experiment (or work with an existing one), send commands to your **[[µLoggers | Device-Control]]**, start **[[recording | Experiment-Configuration#3-status-and-recording-lifecycle]]**, and **[[visualize the collected data | Data-Visualization]]**.
 
 ![Main screen after sign-in](images/gui_main_screen.png)
 

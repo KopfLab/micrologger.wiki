@@ -25,7 +25,7 @@ Additonally, the **Devices** table allows you to define custom labels for indivi
 
 ## 3. Status and recording lifecycle
 
-Once you have linked µLoggers to your experiment and gained control over them, jump over to the **[[Device Control]]** to set them up for use in your experiment. Afterwards, it's time to start recording data for your experiment!
+Once you have linked µLoggers to your experiment and gained control over them, jump over to the **[[Device Control]]** to set them up for use in your experiment. Afterwards, it's time to start recording data for your experiment using the actions described below.
 
 The left sidebar shows the experiment's **owner** and current **status**, together with the available recording actions (see options and screenshots below):
 
