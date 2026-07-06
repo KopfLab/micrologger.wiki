@@ -1,4 +1,4 @@
-All µLogger data is organized in experiments. 
+All **µLogger** data is organized in experiments. 
 While you run an experiment, you can take exclusive control of one/multiple µLoggers available in your lab and all data they send will be stored with your experiment.
 
 ## The experiments list

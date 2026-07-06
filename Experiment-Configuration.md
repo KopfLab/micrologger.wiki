@@ -1,11 +1,15 @@
-# Experiment Configuration
+The **Configuration** tab (visible to the experiment's owner and to admins) is where you name an experiment, edit its details, link **µLoggers**, and start/stop recording.
 
-The **Configuration** tab (visible to the experiment's owner and to admins) is
-where you name an experiment, control its recording, edit its details, and manage
-its devices. Device management has its own page: **[[Managing Devices]]**.
+![Experiment configuration](images/gui_experiment_configuration.png)
 
-<!-- Screenshot placeholder: the configuration tab -->
-![Experiment configuration](images/configuration-overview.png)
+## Name and description
+
+The main area lets you give the experiment a **name** and a **description**. Type your text and click the **Save** button next to each field to store it. 
+Use the **Notes** field to keep additional information about your experiment.
+
+## Linked µLoggers
+
+![Experiment configuration](images/gui_experiment_devices.png)
 
 ## Status and recording lifecycle
 
@@ -23,13 +27,6 @@ with the actions available for that status:
 <!-- Screenshot placeholder: the status sidebar with recording buttons -->
 ![Recording controls](images/configuration-recording.png)
 
-## Name and description
-
-The main area lets you give the experiment a **name** and a **description**. Type
-your text and click the **Save** button next to each field to store it.
-
-<!-- Screenshot placeholder: name and description fields -->
-![Name and description](images/configuration-name-description.png)
 
 ## Deleting an experiment
 
