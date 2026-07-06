@@ -12,14 +12,17 @@ The µLogger brain will power up (takes 2-3 seconds), briefly show the version o
 
 Once the µLogger brain successfully connects to the internet (via Wifi), the wifi symbol will switch to the following symbol instead (without the line through it). The brain may connect to the internet so quickly that you never actually see the screen shown above.
 
+<kbd>
 ![Brain overview screen - with wifi](images/micrologger_display_wifi_3x.png)
+</kbd>
 
 ### Connecting the device
 
 Connect the µlogger device to the brain with a standard network cable (any length works but we generally recommend cables < 20 meters to avoid potential signal interferences for the OD measurement). 
 Once connected, the display on the brain will switch to one showing the device status, which typically looks something like this:
 
-| ![Brain overview screen - connected](images/micrologger_display_connected_3x.png) | ![Brain overview screen - connected](images/micrologger_display_configured_3x.png) |
+![Brain overview screen - connected](images/micrologger_display_connected_3x.png) 
+![Brain overview screen - connected](images/micrologger_display_configured_3x.png)
 
 - **Line 1**: this line shows information about the OD reader
  - **left**:  `SAT:734`
