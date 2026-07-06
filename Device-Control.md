@@ -26,11 +26,10 @@ The **Quick actions** menu provides most of the one-click shortcuts used for com
 | **Change speed** | Edit the stirrer set-point (rpm). |
 | **Save state** | Store the current settings on the device (after a power out, the device will resume with the last saved settings). |
 
-**IMPORTANT**: 
-
- - always **Zero OD Reader** with the exact culture tube used for your experiment before starting the experiment
- - always **Save state** after changing µLogger settings to protect against power outtages
- - if you change device settings while an experiment is already recording it may affect your optical density readings
+> [!IMPORTANT]
+> - always **Zero OD Reader** with the exact culture tube used for your experiment before starting the experiment
+> - always **Save state** after changing µLogger settings to protect against power outtages
+> - if you change device settings while an experiment is already recording it may affect your optical density readings
 
 ## Controls
 
