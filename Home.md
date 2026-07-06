@@ -4,9 +4,9 @@ Welcome to the user guide for our [**µLoggers**](https://github.com/kopflab/mic
 
 If you are setting up a **µLogger** for the first time, please head over to the **[[Getting started]]** page to assemble and power up your **µLogger**.
 
-## [µLogger GUI](https://github.com/KopfLab/micrologger#micrologger)
+## µLogger GUI
 
-With your **µLoggers** set up, it is time to set up an experiment. Log into the [**µLogger GUI**] (for labs working with KopfLab/GEOM, go to https://apps.kopflab.org/micrologger and log in with the credentials we provided you with). Via this GUI, you can:
+With your **µLoggers** set up, it is time to set up an experiment. Log into the [**µLogger GUI**](https://github.com/KopfLab/micrologger#micrologger) (for labs working with KopfLab/GEOM, go to https://apps.kopflab.org/micrologger and log in with the credentials we provided you with). Via this GUI, you can:
 
 - organize your lab work into **experiments** that capture live data from the µLoggers
 - **control the µLoggers** directly — edit their settings, start/stop stirring, zero the optical density detector, etc.
@@ -16,7 +16,7 @@ After signing into the app you land on the main screen (see screenshot below). J
 
 ![Main screen after sign-in](images/gui_main_screen.png)
 
-Note: you typically do NOT need to interact with the buttons in the top navigation bar. The **Help** button simply links back to this tutorial, the other buttons provide the following functionality:
+Note: you typically do NOT need to interact with the buttons in the top navigation bar but here is what they do just in case. The **Help** button simply links back to this tutorial, the other buttons provide the following functionality:
 
 | Control | What it does |
 | --- | --- |
@@ -27,6 +27,8 @@ Note: you typically do NOT need to interact with the buttons in the top navigati
 
 
 ## Contents
+
+Overview of the main pages of this wiki:
 
 - **[[Getting Started]]** — setting up your µLoggers
 - **[[Experiments]]** — creating and selecting experiments
