@@ -1,14 +1,10 @@
-# µLogger Guide
+## µLogger Guide
 
 Welcome to the user guide for our [**µLoggers**](https://github.com/kopflab/micrologger_device#%C2%B5logger) (***M**odular **I**nternet **C**ontrollable **R**eal-time **O**ptical-density Loggers*).
 
-If you are setting up a µLogger for the first time, please head over to the [[Getting started]] page to assemble and power up your µLogger.
+If you are setting up a **µLogger** for the first time, please head over to the [[Getting started]] page to assemble and power up your **µLogger**.
 
-
-
-
-
-## Logging in to the web interface
+## µLogger GUI
 
 With your µLogger(s) set up, it is time to set up an experiment. Log into the µLogger GUI (for labs working with KopfLab/GEOM, go to https://apps.kopflab.org/micrologger and log in with the credentials we provided you with). After signing in you land on the main screen, which looks something like this:
 
