@@ -33,7 +33,6 @@ The left sidebar shows the experiment's **owner** and current **status**, togeth
 | not recording, already started | **Finish experiment** | Archives the experiment and releases its µLoggers. No more data can be recorded, but all existing data stays available. The µLoggers can now by used by the next user/experiment. |
 | not recording, not finished | **Delete experiment** | Permanently removes the experiment and all of its data (USE WITH CARE!). |
 
-
 ![Recording - nothing recorded yet](images/recording_initial.png)
 ![Recording - currently recording](images/recording_on.png)
 ![Recording - paused](images/recording_paused.png)
