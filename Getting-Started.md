@@ -1,8 +1,6 @@
-# Getting Started
+This page describes how to set up the µLogger device and explains what is shown on the display of the µLogger brain. If you are already familiar with this, you can jump straight to the [[µLogger GUI | Home#µlogger-gui]].
 
-## Setting up the µLoggers
-
-### Powering up the brain
+## Powering up the µLogger brain
 
 Connect the 24V power supply to the back of the rectangular µLogger controller box (the "brain"). 
 
@@ -13,7 +11,7 @@ The µLogger brain will power up (takes 2-3 seconds), briefly show the version o
 
 The brains have magnets embedded in the top and bottom so you can easily attach them to any metal surface or stack them on top of each other. Place them in a location where they are easy to see so you can check on your experiments on the fly (outside wall of incubators is a favorite for us). Do not place the brains inside an incubator as this may interfere with their internet connection (and makes it pointless to have the brains separate from the µLogger devices in the first place). Just run the connecting network cable from the brains to whereever you want to place your actual cultures (e.g. inside an incubator).
 
-### Connecting device to brain
+## Connecting device to brain
 
 Connect the µlogger device to the brain with a standard network cable (any length works but we generally recommend cables < 20 meters to avoid potential signal interferences for the OD measurement). 
 Once connected, the display on the brain will switch to one showing the device status, which typically looks something like the below (default µLogger settings on the left, fully configured µLogger on the right). 
@@ -47,7 +45,7 @@ Finally, if you ever still see the warning triangle (brain screen upper right co
 
 ![Brain overview screen - saturation error](images/micrologger_display_saturated_3x.png) 
 
-### Changing device adapters
+## Changing device adapters
 
 ![micrologger base](images/micrologger_device_nozzle_0.4mm.png) 
 
@@ -64,25 +62,3 @@ If you are growing phototrophs and want to use the µLoggers' light control func
 
 ![Adapters - light for small culture vessel](images/micrologger_light_adapter_down_nozzle_0.4mm.png) 
 ![Adapters - light for big culture vessel](images/micrologger_light_adapter_up_nozzle_0.4mm.png) 
-
-
-## Logging in to the web interface
-
-With your µLogger(s) set up, it is time to set up an experiment. Log into the µLogger GUI (for labs working with KopfLab/GEOM, go to https://apps.kopflab.org/micrologger and log in with the credentials we provided you with). After signing in you land on the main screen, which looks something like this:
-
-![Main screen after sign-in](images/gui_main_screen.png)
-
-### The top bar
-
-You typically do NOT need to interact with the buttons in the top navigation bar. The **Help** button simply links back to this tutorial, the other buttons provide the following functionality:
-
-| Control | What it does |
-| --- | --- |
-| **Group** | If you belong to more than one lab group, pick which group's µLoggers and experiments to work with. |
-| **Timezone** | The timezone used for all date/time displays and plots (if the app did not detect your time zone correctly). |
-| **Theme** | The visual theme of the app (if you don't like our default). |
-| **Light/Dark** | Toggle light or dark mode (everyone has their own preference, you know it). |
-
-### Setting up your experiment!
-
-The rest of the GUI's welcome screen is devoted to your **experiments** — see the **[[Experiments]]** tutorial to create a new experiment or work with an existing one.
