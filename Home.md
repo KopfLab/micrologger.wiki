@@ -20,15 +20,12 @@ After signing into the app you land on the main screen (see screenshot below).
 
 ![Main screen after sign-in](images/gui_main_screen.png)
 
-
-Note: you typically do NOT need to interact with the buttons in the top navigation bar but here is what they do just in case. The **Help** button simply links back to this tutorial, the other buttons provide the following functionality:
-
-| Control | What it does |
-| --- | --- |
-| **Group** | If you belong to more than one lab group, pick which group's µLoggers and experiments to work with. |
-| **Timezone** | The timezone used for all date/time displays and plots (if the app did not detect your time zone correctly). |
-| **Theme** | The visual theme of the app (if you don't like our default). |
-| **Light/Dark** | Toggle light or dark mode (everyone has their own preference, you know it). |
+> [!NOTE]
+> You typically do NOT need to interact with the buttons in the top navigation bar but here is what they do just in case. The **Help** button simply links back to this tutorial, the other buttons provide the following functionality:
+> - **Group**: if you belong to more than one lab group, pick which group's µLoggers and experiments to work with
+> - **Timezone**: the timezone used for all date/time displays and plots (if the app did not detect your time zone correctly)
+> - **Theme**: the visual theme of the app (if you don't like our default)
+> - **Light/Dark**: toggle light or dark mode (everyone has their own preference, you know it)
 
 
 ## Contents
