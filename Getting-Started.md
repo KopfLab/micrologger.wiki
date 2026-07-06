@@ -2,9 +2,15 @@
 
 ## Setting up the µLoggers
 
-![brain screen](images/micrologger_display.png)
+Connect the 24V power supply to the back of the rectangular µLogger controller box (the "brain"). 
 
-![brain screen amplified](images/micrologger_display_8x.png)
+The µLogger brain will power up (takes 2-3 seconds), briefly show the version of the µLogger software running on the controller, and then switch to the following view with the name of your µLogger in the upper left corner (this uniquely identifies this particular brain), and a warning triangle and wifi symbol in the upper right corner. The warning triangle is display because the "brain" is not connected to a reader yet (hence the "connect to reader" message on the screen), and the wifi symbol indicates whether the brain is connected to the internet. 
+
+![Brain overview screen - no wifi](images/micrologger_display_no_wifie_3x.png)
+
+Once the µLogger brain successfully connects to the internet (via Wifi), the wifi symbol will switch to the following symbol instead (without the line through it). The brain may connect to the internet so quickly that you never actually see the screen shown above.
+
+![Brain overview screen - with wifi](images/micrologger_display_wifi_3x.png)
 
 
 ## Signing in
