@@ -9,7 +9,7 @@ If you are setting up a **µLogger** for the first time, please head over to the
 > 1. Log into the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-app]])
 > 1. Create a new experiment (more details [[here | Experiments]])
 > 1. Give your experiment a name and link your **µLoggers** to the experiment (more details [[here | Experiment-Configuration]])
-> 1. Use the device control **Quick Actions** to adjust the stirrer settings, (optionally) set up an illumination schedule, and zero the **µLoggers** with uninoculated culture vials (more details [[here | Device-Control]]) that just have your growth medium and a magnetic stir bar
+> 1. Use the device control **Quick Actions** (more details [[here | Device-Control]]) to adjust the stirrer settings, (optionally) set up an illumination schedule, and zero the **µLoggers** with uninoculated culture vials that just have your growth medium and a magnetic stir bar
 > 1. Start your experiment recording (more details [[here | Experiment-Configuration#3-status-and-recording-lifecycle]]) and inoculate your cultures (for best results, mark the culture vials to keep them always in the same orientation after zeroing)
 > 1. Visualize the incoming data to follow the growth curves (more details [[here | Data-Visualization]])
 
@@ -22,7 +22,7 @@ With your **µLoggers** set up, it is time to set up an experiment. Log into the
 - **control the µLoggers** directly — edit their settings, start/stop stirring, zero the optical density detector, etc.
 - **visualize** the recorded time-series data and export it
 
-After signing into the app you land on the main screen (see screenshot below). 
+After signing into the app you land on the main screen (see screenshot below).
 
 > [!TIP]
 > **Jump over to the [[experiments]] tutorial to create a new experiment (or work with an existing one), send commands to your [[µLoggers | Device-Control]], start [[recording | Experiment-Configuration#3-status-and-recording-lifecycle]], and [[visualize the collected data | Data-Visualization]].**
