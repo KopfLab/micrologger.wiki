@@ -9,8 +9,8 @@ If you are setting up a **µLogger** for the first time, please head over to the
 > 1. Log into the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-app]])
 > 1. Create a new experiment (more details [[here | Experiments]])
 > 1. Give your experiment a name and link your **µLoggers** to the experiment (more details [[here | Experiment-Configuration]])
-> 1. Use the device control **Quick Actions** to (optionally) set a stir speed & turn on the stirrer, (optionally) set up an illumination schedule, and (obligatorily) zero the **µLoggers** with uninoculated culture vials (more details [[here | Device-Control]])
-> 1. Start your experiment recording (more details [[here | Experiment-Configuration#3-status-and-recording-lifecycle]])
+> 1. Use the device control **Quick Actions** to set a stir speed & turn on the stirrer, (optionally) set up an illumination schedule, and zero the **µLoggers** with uninoculated culture vials (more details [[here | Device-Control]]) that just have your growth medium and a magnetic stir bar
+> 1. Start your experiment recording (more details [[here | Experiment-Configuration#3-status-and-recording-lifecycle]]) and inoculate your cultures (for best results, mark the culture vials to keep them always in the same orientation after zeroing)
 > 1. Visualize the incoming data to follow the growth curves (more details [[here | Data-Visualization]])
 
 
