@@ -1,12 +1,22 @@
-## µLogger Guide
-
 Welcome to the user guide for our [**µLoggers**](https://github.com/kopflab/micrologger_device#%C2%B5logger) (***M**odular **I**nternet **C**ontrollable **R**eal-time **O**ptical-density Loggers*).
 
 If you are setting up a **µLogger** for the first time, please head over to the **[[Getting started]]** page to assemble and power up your **µLogger**.
 
-## µLogger GUI
+## Quick Start Guide
 
-With your **µLoggers** set up, it is time to set up an experiment. Log into the [**µLogger GUI**](https://github.com/KopfLab/micrologger#micrologger) (for labs working with KopfLab/GEOM, go to https://apps.kopflab.org/micrologger and log in with the credentials we provided you with). Via this GUI, you can:
+> [!TIP]
+> 1. Power up your WiFi hotspot and **µLoggers** (more details [[here | Getting-started]])
+> 1. Log into the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-gui]])
+> 1. Create a new experiment (more details [[here | Experiments]])
+> 1. Give your experiment a name and link your **µLoggers** to the experiment (more details [[here | Experiment-Configuration]])
+> 1. Use the device control **Quick Actions** to (optionally) set a stir speed & turn on the stirrer, (optionally) set up an illumination schedule, and (obligatorily) zero the **µLoggers** with uninoculated culture vials (more details [[here | Device-Control#quick-actions]])
+> 1. Start your experiment recording (more details [[here | Experiment-Configuration#3-status-and-recording-lifecycle]])
+> 1. Visualize the incoming data to follow the growth curves (more details [[here | Data-Visualization]])
+
+
+## µLogger App
+
+With your **µLoggers** set up, it is time to set up an experiment. Log into the [**µLogger App**](https://github.com/KopfLab/micrologger#micrologger) (for labs working with KopfLab/GEOM, go to https://apps.kopflab.org/micrologger and log in with the credentials we provided you with). Via this GUI, you can:
 
 - organize your lab work into **experiments** that capture live data from the µLoggers
 - **control the µLoggers** directly — edit their settings, start/stop stirring, zero the optical density detector, etc.

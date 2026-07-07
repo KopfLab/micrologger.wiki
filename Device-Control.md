@@ -28,6 +28,7 @@ The **Quick actions** menu provides most of the one-click shortcuts used for com
 | **Start stirring** | Start the stirrer. |
 | **Stop stirring** | Stop the stirrer. |
 | **Change speed** | Edit the stirrer set-point (rpm). |
+| **Set Illumination** | Opens a sub-menu of illumination actions: **Set intensity** (light intensity, %), **Set time ON** / **Set time OFF** (how long the light stays on/off per cycle), **Set start time** (time of day the schedule begins), and **Start schedule** (begin the on/off light schedule). |
 | **Save state** | Store the current settings on the device (after a power out, the device will resume with the last saved settings). |
 
 > [!IMPORTANT]
