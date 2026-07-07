@@ -6,7 +6,7 @@ If you are setting up a **µLogger** for the first time, please head over to the
 
 > [!TIP]
 > 1. Power up your WiFi hotspot and **µLoggers** (more details [[here | Getting-started]])
-> 1. Log into the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-gui]])
+> 1. Log into the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-app]])
 > 1. Create a new experiment (more details [[here | Experiments]])
 > 1. Give your experiment a name and link your **µLoggers** to the experiment (more details [[here | Experiment-Configuration]])
 > 1. Use the device control **Quick Actions** to (optionally) set a stir speed & turn on the stirrer, (optionally) set up an illumination schedule, and (obligatorily) zero the **µLoggers** with uninoculated culture vials (more details [[here | Device-Control#quick-actions]])

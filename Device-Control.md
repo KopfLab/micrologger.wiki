@@ -8,7 +8,7 @@ The **left sidebar** shows the µLoggers under the control of this experiment. S
 
 ## Data structures
 
-The main **Data structures** card shows the selected µLoggers' settings. Use **Request latest data** to pull the current values from the µLoggers (only works for those that are online). You can browse the available settings, search them, and edit as you see fit. Please consult the extensive documentation for this [**GUI component**](https://github.com/KopfLab/sddsParticle#using-the-app) on help with editing settings, sending commands, adjusting publishing behaviour etc.
+The main **Data structures** table shows the selected µLoggers' settings. Use **Request latest data** to pull the current values from the µLoggers (only works for those that are online). You can browse the available settings, search them, and edit as you see fit. Please consult the extensive documentation for this [**GUI component**](https://github.com/KopfLab/sddsParticle#using-the-app) on help with editing settings, sending commands, adjusting publishing behaviour etc.
 
 > [!TIP]
 > - for the most commonly used operations, take a look at the **Quick Actions** below
