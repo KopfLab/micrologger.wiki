@@ -11,8 +11,9 @@ The **left sidebar** shows the µLoggers under the control of this experiment. S
 The main **Data structures** card shows the selected µLoggers' settings. Use **Request latest data** to pull the current values from the µLoggers (only works for those that are online). You can browse the available settings, search them, and edit as you see fit. Please consult the extensive documentation for this [**GUI component**](https://github.com/KopfLab/sddsParticle#using-the-app) on help with editing settings, sending commands, adjusting publishing behaviour etc.
 
 > [!TIP]
-> For the most commonly used operations, take a look at the quick actions below.
-> For a full description of everything that can be adjusted on a µLogger through this tree, see the [**µLogger SDDS structure tree**](https://github.com/KopfLab/micrologger_device#the-sdds-structure-tree) (OD reader, stirrer, illumination, etc.), in addition to the common [**`SYSTEM` settings**](https://github.com/KopfLab/SDDS_particleSpike#the-system-structure) shared by every SDDS Particle device (identity, vitals, and recording/publishing). 
+> - for the most commonly used operations, take a look at the **Quick Actions** below
+> - for a full description of everything that can be adjusted on a µLogger through this tree, see the [**µLogger SDDS structure tree**](https://github.com/KopfLab/micrologger_device#the-sdds-structure-tree) (OD reader, stirrer, illumination, etc.)
+> - for a description of all settings shared by all Kopf lab devices including the µLoggers, see the [**`SYSTEM` settings**](https://github.com/KopfLab/SDDS_particleSpike#the-system-structure) (identity, vitals, and recording/publishing)
 
 
 ## Quick actions
