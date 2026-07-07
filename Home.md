@@ -5,13 +5,13 @@ If you are setting up a **µLogger** for the first time, please head over to the
 ## Quick Start Guide
 
 > [!TIP]
-> 1. Power up your WiFi hotspot and **µLoggers** (more details [[here | Getting-started]])
-> 1. Log into the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-app]])
-> 1. Create a new experiment (more details [[here | Experiments]])
-> 1. Give your experiment a name and link your **µLoggers** to the experiment (more details [[here | Experiment-Configuration]])
-> 1. Use the device control **Quick Actions** (more details [[here | Device-Control]]) to adjust the stirrer settings, (optionally) set up an illumination schedule, and zero the **µLoggers** with uninoculated culture vials that just have your growth medium and a magnetic stir bar
-> 1. Start your experiment recording (more details [[here | Experiment-Configuration#3-status-and-recording-lifecycle]]) and inoculate your cultures (for best results, mark the culture vials to keep them always in the same orientation after zeroing)
-> 1. Visualize the incoming data to follow the growth curves (more details [[here | Data-Visualization]])
+> 1. **Power up** your WiFi hotspot and **µLoggers** (more details [[here | Getting-started]])
+> 1. **Log in** to the [**µLogger App**](https://apps.kopflab.org/micrologger) (more details [[here | Home#µlogger-app]])
+> 1. **Create a new experiment** (more details [[here | Experiments]])
+> 1. Give your experiment a name and **link your µLoggers** to the experiment (more details [[here | Experiment-Configuration]])
+> 1. Use the **device control Quick Actions** (more details [[here | Device-Control]]) to adjust the stirrer settings, (optionally) set up an illumination schedule, and zero the **µLoggers** with uninoculated culture vials that just have your growth medium and a magnetic stir bar
+> 1. **Start your experiment recording** (more details [[here | Experiment-Configuration#3-status-and-recording-lifecycle]]) and inoculate your cultures (for best results, mark the culture vials to keep them always in the same orientation after zeroing)
+> 1. **Visualize** the incoming data to follow the growth curves (more details [[here | Data-Visualization]])
 
 
 ## µLogger App
