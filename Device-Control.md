@@ -25,11 +25,21 @@ The **Quick actions** menu provides most of the one-click shortcuts used for com
 | **Zero OD Reader** | Zero the optical-density reader. |
 | **Change read interval** | Change how frequently the optical density is measured. |
 | **Change publish interval** | Change how frequently the data is recorded (i.e. how long the averaging interval is for OD measurements). |
+| **Set Stirring** | Opens the **Stirring** sub-menu (see below) with the stirrer actions. |
+| **Set Illumination** | Opens the **Illumination** sub-menu (see below) with the individual light-schedule actions. |
+| **Save state** | Store the current settings on the device (after a power out, the device will resume with the last saved settings). |
+
+### Stirring sub-menu
+
+**Set Stirring** opens a second pop-up with the stirrer actions:
+
+| Action | What it does |
+| --- | --- |
 | **Start stirring** | Start the stirrer. |
 | **Stop stirring** | Stop the stirrer. |
 | **Change speed** | Edit the stirrer set-point (rpm). |
-| **Set Illumination** | Opens the **Illumination** sub-menu (see below) with the individual light-schedule actions. |
-| **Save state** | Store the current settings on the device (after a power out, the device will resume with the last saved settings). |
+| **Stir through OD read** | Keep the stirrer running during optical density reads (instead of pausing it for each read). This works well for relatively slow stir speeds that don't create a vortex that interferes with the optical density beam. Make sure to zero with this setting set the same way as during your experiment, otherwise your OD measurements will loose accuracy. |
+| **Vortex before OD read** | Briefly spin the stirrer up (vortex) before each optical density read. This is important if you do not stir your experiment, otherwise the cells will not be uniformly suspended for the OD read. |
 
 ### Illumination sub-menu
 
