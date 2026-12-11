@@ -43,7 +43,8 @@ After signing into the app you land on the main screen (see screenshot below).
 Overview of the main pages of this wiki:
 
 - **[[Getting Started]]** — setting up your µLoggers
-- **[[Experiments]]** — creating and selecting experiments
+- **[[Experiments]]** — creating, selecting and comparing experiments
+- **[[Devices]]** — overview of all µLoggers in your lab group and starting experiments with them
 - **[[Experiment Configuration]]** — naming, describing, recording, finishing and deleting experiments
 - **[[Data Visualization]]** — plotting the recorded data and exporting plots/data
 - **[[Device Control]]** — inspecting and editing device settings, running quick
