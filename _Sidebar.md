@@ -7,3 +7,4 @@
 - [[Experiment Configuration]]
 - [[Device Control]]
 - [[Data Visualization]]
+- [[Bluetooth control | Home#bluetooth-control]]
